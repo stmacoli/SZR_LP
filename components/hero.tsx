@@ -20,7 +20,7 @@ export function Hero() {
       {/* Background Image Pattern */}
       <div className="absolute inset-0">
         <Image
-          src="/hero/hero.jpg"
+          src="/hero/hero.webp"
           alt="Padrão africano decorativo"
           fill
           className="object-cover opacity-30"
@@ -46,7 +46,7 @@ export function Hero() {
         }`}>
           <div className="relative w-40 h-40">
             <Image
-              src="/images/logo-studio.png"
+              src="/images/logo-studio.webp"
               alt="Logotipo Studio Zileide Rocha"
               fill
               sizes="80px"

@@ -39,7 +39,7 @@ export function Header() {
           <a href="#" className="flex items-center gap-2">
             <div className="relative w-10 h-10 shrink-0">
               <Image
-                src="/images/logo-studio.png"
+                src="/images/logo-studio.webp"
                 alt="Logotipo Studio Zileide Rocha"
                 fill
                 sizes="40px"
