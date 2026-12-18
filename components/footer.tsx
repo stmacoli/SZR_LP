@@ -11,7 +11,7 @@ export function Footer() {
             <div className="flex items-center gap-3 mb-4">
               <div className="relative w-12 h-12 shrink-0">
                 <Image
-                  src="/images/logo-studio.png"
+                  src="/images/logo-studio.webp"
                   alt="Logotipo Studio Zileide Rocha"
                   fill
                   sizes="48px"

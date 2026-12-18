@@ -21,7 +21,7 @@ const professionals = [
     description:
       "Com mais de 5 anos de experiência, Zileide traz a beleza e tradição africana para cada atendimento.",
     quote: "A beleza começa quando você decide ser você mesma.",
-    image: "/profissionais/ceo_profissional_zileide.jpg",
+    image: "/profissionais/ceo_profissional_zileide.webp",
     initials: "ZR",
     experience: "18+",
     clients: "+500",
@@ -32,7 +32,7 @@ const professionals = [
     description:
       "Especialista em nail art e técnicas de alongamento, Mariana transforma unhas em verdadeiras obras de arte.",
     quote: "Cada unha é uma tela em branco esperando para ganhar vida.",
-    image: "/profissionais/manicure_profissional_mariana.png",
+    image: "/profissionais/manicure_profissional_mariana.webp",
     initials: "MB",
     experience: "9+",
     clients: "+300",
